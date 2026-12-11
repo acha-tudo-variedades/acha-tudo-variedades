@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acha Tudo Variedades — Painel de Vendas</title>
+<meta name="description" content="Painel de vendas Acha Tudo Variedades: Mercado Livre e Shopee, lucro, anúncios e relatórios.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <form class="login-card" id="loginForm">
+    <div class="logo">ACHA TUDO<br>VARIEDADES</div>
+    <h1>Painel de Vendas</h1>
+    <p class="muted">Acesso para Vinicius e funcionários autorizados.</p>
+    <label>Usuário<input id="user" value="ViniciusMaziviero" autocomplete="username" required></label>
+    <label>Senha<input id="pass" type="password" autocomplete="current-password" placeholder="Sua senha"></label>
+    <button type="submit">Entrar</button>
+    <p class="warn"><strong>Versão de demonstração:</strong> este pacote ainda não tem backend de login ligado. Não use senha real aqui. O login de verdade entra com banco de dados e senhas criptografadas (veja o guia).</p>
+  </form>
+</div>
+
+<div id="app" class="app hidden">
+  <aside>
+    <div class="logo small">ACHA TUDO VARIEDADES</div>
+    <nav id="nav">
+      <button data-tab="inicio" class="active">Início</button>
+      <button data-tab="vendas">$ Vendas e lucro</button>
+      <button data-tab="anuncios">▭ Anúncios</button>
+      <button data-tab="atendimento">✉ Atendimento</button>
+      <button data-tab="relatorios">▤ Relatórios</button>
+      <button data-tab="oportunidades">☆ Oportunidades</button>
+      <button data-tab="integracao">⇄ Integração ML/Shopee</button>
+      <button data-tab="equipe">♙ Equipe</button>
+      <button data-tab="ideias">✦ Melhorias</button>
+      <button data-tab="lucro">$ Lucro</button>
+      <button data-tab="nota">★ Nota</button>
+      <button data-tab="alertas">🔔 Alertas</button>
+      <button data-tab="divulgar">➤ Divulgar</button>
+      <button data-tab="resumo">▤ Resumo</button>
+      <button data-tab="tarefas">✓ Tarefas</button>
+      <button data-tab="etiqueta">▭ Etiqueta</button>
+      <button data-tab="estoque">▦ Meu Estoque</button>
+      <button data-tab="configuracoes">⚙ Configurações</button>
+      <button data-tab="fulfillment">➤ Gestão de Fulfillment</button>
+      <button data-tab="gerenciamento">▣ Gerenciamento</button>
+      <button data-tab="analitico">↗ Analítico</button>
+      <button data-tab="ads">◎ Ads</button>
+      <button data-tab="abc">▥ Curva ABC</button>
+      <button data-tab="dashboard">▦ Dashboard</button>
+
+    </nav>
+    <button id="logout" class="ghost">Sair</button>
+  </aside>
+  <main>
+    <img class="banner-topo" src="banner-topo.jpg?v=2" alt="Acha Tudo Variedades — Tudo para o seu lar, com preço que cabe no bolso!">
+    <header><h2 id="title">Início</h2><span class="badge" id="badgeDados">Dados de demonstração</span><button id="atualizarApp" type="button">↻ Atualizar</button></header>
+    <section data-panel="inicio">
+      <div class="cards">
+        <div class="card"><span>Faturamento (demonstração)</span><strong>R$ 1.549,00</strong></div>
+        <div class="card"><span>Lucro pós-anúncios (demonstração)</span><strong class="green">R$ 52,21</strong></div>
+        <div class="card"><span>Vendas no filtro (demonstração)</span><strong>20</strong></div>
+        <div class="card"><span>Margem (demonstração)</span><strong class="green">3,4%</strong></div>
+      </div>
+      <p class="note">Dados reais só entram depois da aprovação/autorização da integração do Mercado Livre e da Shopee.</p>
+    </section>
+    <section data-panel="vendas" class="hidden"><h3>Vendas e lucro</h3><p>Status do pedido, lucro por venda descontando custo, taxa e frete, alertas de margem baixa e quanto pagar ao fornecedor. (Demonstração)</p></section>
+    <section data-panel="anuncios" class="hidden"><h3>Anúncios</h3><p>Ativos, pausados, com problema, preço, estoque, visitas e vendas. (Demonstração)</p></section>
+    <section data-panel="atendimento" class="hidden"><h3>Atendimento e reputação</h3><p>Perguntas, reclamações, cancelamentos, reputação e prazos de envio. (Demonstração)</p></section>
+    <section data-panel="relatorios" class="hidden"><h3>Relatórios</h3><p>Vendas por dia/semana/mês, mais vendidos, mais lucrativos e Mercado Livre x Shopee. (Demonstração)</p></section>
+    <section data-panel="oportunidades" class="hidden"><h3>Oportunidades</h3><p>Produtos pesquisados na internet com boa margem estimada em 10/12/2026. Estimativa não é garantia de venda.</p><ul><li><strong>Camisetas gamer, anime e gospel (Nexora)</strong> — custo confirmado R$ 21,40, venda R$ 71,90. Recomendado: continuar publicando.</li><li><strong>Air Fryer Elgin (C7)</strong> — custo confirmado R$ 189,00, venda R$ 299,90, lucro estimado no Mercado Livre Premium R$ 30,47. Recomendado: manter.</li><li><strong>Kit utensílios de cozinha</strong> — categoria forte em casa/cozinha; confirmar custo no fornecedor antes de publicar.</li><li><strong>Kit potes herméticos</strong> — confirmar custo e margem antes de publicar.</li><li><strong>Organizadores para casa</strong> — confirmar custo e margem antes de publicar.</li><li><strong>Acessórios para celular</strong> — confirmar custo, margem e regras da categoria antes de publicar.</li><li><strong>Produtos pet</strong> — confirmar custo e margem antes de publicar.</li><li><strong>Beleza e cuidados pessoais</strong> — confirmar custo, margem e exigências sanitárias antes de publicar.</li><li><strong>Ventilador e mini ventilador</strong> — confirmar custo e margem antes de publicar.</li></ul></section>
+    <section data-panel="integracao" class="hidden"><h3>Integração</h3><p id="statusML">Mercado Livre: aplicação “Acha Tudo Variedades Vendas” <strong>aprovada e em Produção</strong> (11/12/2026). Conferindo conexão…</p><p><a href="/api/ml-auth"><button type="button">Conectar Mercado Livre</button></a></p><p>Shopee: integração ainda não aprovada — precisa do primeiro pedido na loja. Dados da Shopee seguem demonstração marcada.</p></section>
+    <section data-panel="equipe" class="hidden"><h3>Equipe</h3><p>Administrador: ViniciusMaziviero. Funcionários serão cadastrados aqui quando o backend com banco de dados estiver ligado — cada um cria a própria senha no primeiro acesso.</p></section>
+  <section data-panel="ideias" class="hidden"><h3>Melhorias inspiradas nos melhores aplicativos</h3><ul><li><strong>Calculadora de lucro</strong> — custo, taxa, frete e preço ideal antes de publicar.</li><li><strong>Nota do anúncio</strong> — título, fotos, descrição e preço avaliados de 0 a 100.</li><li><strong>Concorrentes</strong> — quem vende o mesmo produto, por quanto e com quais vantagens.</li><li><strong>Alertas</strong> — preço caiu, estoque acabando, anúncio com problema e venda nova.</li><li><strong>Financeiro do mês</strong> — receitas, custos e lucro real sem planilha.</li><li><strong>Atendimento numa fila só</strong> — perguntas e reclamações do Mercado Livre e da Shopee juntas, com respostas prontas.</li><li><strong>Tarefas da equipe</strong> — quem faz o quê, com metas da loja.</li><li><strong>Aviso de venda na hora</strong> — com quanto pagar ao fornecedor.</li><li><strong>Preço inteligente</strong> — avisar quando o concorrente baixar o preço.</li><li><strong>Produtos parados</strong> — o que não vende há muito tempo, para baixar preço ou divulgar.</li><li><strong>Resumo do dia</strong> — vendas, lucro e pendências no celular.</li><li><strong>Botão divulgar</strong> — propaganda do produto para Instagram, Threads e WhatsApp num toque.</li><li><strong>Palavras-chave em alta</strong> — termos que os compradores mais buscam para usar nos títulos.</li></ul><p><strong>Categorias:</strong> <a href="#cat-lucro">Lucro</a> · <a href="#cat-anuncio">Anúncio</a> · <a href="#cat-divulgar">Divulgar</a> · <a href="#cat-financeiro">Financeiro</a> · <a href="#cat-equipe">Equipe</a> · <a href="#cat-atendimento">Atendimento</a> · <a href="#cat-resumo">Resumo</a></p><h4 id="cat-lucro">Calculadora de lucro automática</h4><label>Custo do produto (R$) <input id="custo" type="number" step="0.01" value="21.40"></label><label>Preço de venda (R$) <input id="preco" type="number" step="0.01" value="71.90"></label><label>Taxa do marketplace (%) <input id="taxa" type="number" step="0.1" value="20"></label><label>Frete do vendedor (R$) <input id="frete" type="number" step="0.01" value="0"></label><button id="calcLucro" type="button">Calcular lucro</button><p id="resultadoLucro"></p><h4 id="cat-anuncio">Nota do anúncio automática</h4><label><input id="tituloBom" type="checkbox"> Título claro com palavra-chave</label><label><input id="fotosBoas" type="checkbox"> Fotos boas do produto real</label><label><input id="descricaoBoa" type="checkbox"> Descrição completa</label><label><input id="precoBom" type="checkbox"> Preço competitivo com lucro acima de R$ 10</label><button id="calcNota" type="button">Calcular nota</button><p id="resultadoNota"></p><h4 id="cat-divulgar">Botão divulgar automático</h4><label>Produto <input id="produtoDivulgar" type="text" placeholder="Nome do produto"></label><label>Preço (R$) <input id="precoDivulgar" type="text" placeholder="71,90"></label><button id="gerarDivulgacao" type="button">Gerar propaganda</button><textarea id="textoDivulgacao" rows="4" style="width:100%"></textarea><button id="copiarDivulgacao" type="button">Copiar propaganda</button><h4 id="cat-financeiro">Financeiro do mês automático</h4><label>Receitas do mês (R$) <input id="receitas" type="number" step="0.01"></label><label>Custos do mês (R$) <input id="custos" type="number" step="0.01"></label><button id="calcFinanceiro" type="button">Calcular resultado</button><p id="resultadoFinanceiro"></p><h4 id="cat-equipe">Tarefas da equipe</h4><label>Nova tarefa <input id="novaTarefa" type="text" placeholder="Ex.: conferir pedidos"></label><button id="addTarefa" type="button">Adicionar tarefa</button><ul id="listaTarefas"></ul><h4 id="cat-atendimento">Respostas prontas de atendimento</h4><ul><li>Olá! Obrigado pela compra. Seu pedido será preparado com carinho.</li><li>Olá! O produto está disponível. Qualquer dúvida, estou à disposição.</li><li>Olá! Vou verificar e já te retorno. Obrigado pela paciência.</li></ul><h4 id="cat-resumo">Resumo do dia automático</h4><button id="resumoDia" type="button">Gerar resumo de hoje</button><p id="resultadoResumo"></p><p>Aviso de venda, preço inteligente, produtos parados, concorrentes, financeiro e atendimento automático ligam sozinhos quando as integrações do Mercado Livre e da Shopee forem aprovadas.</p></section>
+  <section data-panel="lucro" class="hidden"><h3>Calculadora de lucro</h3><p>Custo, taxa, frete e preço ideal antes de publicar. Use a calculadora na aba Melhorias.</p></section>
+    <section data-panel="nota" class="hidden"><h3>Nota do anúncio</h3><p>Título, fotos, descrição e preço avaliados de 0 a 100. Use a nota na aba Melhorias.</p></section>
+    <section data-panel="alertas" class="hidden"><h3>Alertas, concorrentes e preço inteligente</h3><ul><li>Concorrentes: camisetas de nicho R$ 39,99 a R$ 69,90; seu preço R$ 71,90.</li><li>Concorrentes: Air Fryer R$ 170,00 a R$ 349,90; seu anúncio R$ 299,90.</li><li>Produtos perdendo dinheiro: Camiseta Infantil Senna lucrou só R$ 1,88; preço corrigido para R$ 62,90.</li><li>Notificação de venda do meu estoque: aviso na hora com produto, quantidade, valor e botão Imprimir etiqueta.</li><li>Aviso de venda, preço inteligente, estoque e produtos parados ligam sozinhos quando Mercado Livre e Shopee aprovarem a integração.</li></ul></section>
+    <section data-panel="divulgar" class="hidden"><h3>Botão divulgar</h3><p>Propaganda pronta para Instagram, Threads e WhatsApp na aba Melhorias.</p></section>
+    <section data-panel="resumo" class="hidden"><h3>Resumo do dia</h3><p>Vendas, lucro e pendências reais entram sozinhos quando Mercado Livre e Shopee forem aprovados. Atendimento numa fila só, com respostas prontas, na aba Melhorias.</p></section>
+    <section data-panel="tarefas" class="hidden"><h3>Tarefas da equipe</h3><ul><li>Conferir pedidos e etiquetas do dia</li><li>Responder perguntas do Mercado Livre e da Shopee</li><li>Divulgar 3 produtos por dia no Instagram e Threads</li><li>Conferir produtos com lucro abaixo de R$ 10</li></ul></section>
+  <section data-panel="etiqueta" class="hidden"><h3>Etiqueta do meu estoque</h3><p>Produto vendido do seu próprio estoque aparece aqui, com o botão de imprimir a etiqueta. Quando a integração do Mercado Livre e da Shopee for aprovada, o botão baixa a etiqueta real do pedido.</p><p>Agência mais próxima da Rua dos Salmos, 222, IAPI, Osasco, CEP 06233-290: aparece aqui quando sair a venda, para você depositar o produto.</p><button type="button">Imprimir etiqueta</button></section>
+  <section data-panel="estoque" class="hidden"><h3>Produtos em estoque (meus)</h3><p>Aqui você visualiza seus produtos próprios em estoque, com quantidade e preço. Quando a integração do Mercado Livre e da Shopee for aprovada, os produtos e quantidades reais entram sozinhos.</p></section>
+  <section data-panel="dashboard" class="hidden"><h3>Dashboard — lucro em tempo real</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0">
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Faturamento</small><br><strong>R$ 1.549,00</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Líquido Marketplace</small><br><strong>R$ 1.100,00</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Lucro Bruto</small><br><strong>R$ 52,21</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Margem</small><br><strong>3,4%</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Número de Vendas</small><br><strong>20</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Ticket Médio</small><br><strong>R$ 77,45</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Valor em Ads</small><br><strong>R$ 0,00</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Unidades Vendidas</small><br><strong>20</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Retorno Sobre Investimento</small><br><strong>0%</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>TACOS</small><br><strong>0%</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>MPA</small><br><strong>3,4%</strong></div>
+<div style="background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px"><small>Lucro pós Ads</small><br><strong>R$ 52,21</strong></div>
+</div><ul><li>🖼️ Camiseta Anime Samurai — R$ 71,90</li><li>🖼️ Air Fryer Elgin — R$ 299,90 · lucro R$ 30,47</li><li>🖼️ Camiseta Infantil Formula 1 — R$ 62,90 · lucro R$ 14,03</li></ul><svg viewBox="0 0 640 300" style="width:100%;background:linear-gradient(180deg,#fff,#fff7ed);border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.12)">
+<defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a00"/><stop offset="1" stop-color="#ffb25e"/></linearGradient></defs>
+<g stroke="#e5e7eb"><line x1="40" y1="60" x2="610" y2="60"/><line x1="40" y1="120" x2="610" y2="120"/><line x1="40" y1="180" x2="610" y2="180"/><line x1="40" y1="240" x2="610" y2="240"/></g>
+<g>
+<polygon points="80,240 80,150 115,135 115,225" fill="#c2410c"/><rect x="80" y="150" width="55" height="90" fill="url(#b1)"/><polygon points="80,150 115,135 170,135 135,150" fill="#fed7aa"/>
+<polygon points="190,240 190,110 225,95 225,225" fill="#15803d"/><rect x="190" y="110" width="55" height="130" fill="#22c55e"/><polygon points="190,110 225,95 280,95 245,110" fill="#bbf7d0"/>
+<polygon points="300,240 300,135 335,120 335,225" fill="#1d4ed8"/><rect x="300" y="135" width="55" height="105" fill="#3b82f6"/><polygon points="300,135 335,120 390,120 355,135" fill="#bfdbfe"/>
+<polygon points="410,240 410,70 445,55 445,225" fill="#7c3aed"/><rect x="410" y="70" width="55" height="170" fill="#a855f7"/><polygon points="410,70 445,55 500,55 465,70" fill="#e9d5ff"/>
+<polygon points="520,240 520,100 555,85 555,225" fill="#be123c"/><rect x="520" y="100" width="55" height="140" fill="#f43f5e"/><polygon points="520,100 555,85 610,85 575,100" fill="#fecdd3"/>
+</g>
+<g font-size="16" fill="#374151" text-anchor="middle"><text x="107" y="270">Seg</text><text x="217" y="270">Ter</text><text x="327" y="270">Qua</text><text x="437" y="270">Qui</text><text x="547" y="270">Sex</text></g>
+</svg><p>Gráfico 3D de vendas da semana</p><ul><li>Seg — R$ 150,00 · Camisetas</li><li>Ter — R$ 280,00 · Air Fryer</li><li>Qua — R$ 360,00 · Camisetas anime</li><li>Qui — R$ 480,00 · Produtos de casa</li><li>Sex — R$ 279,00 · Camisetas gamer</li></ul><p>Vendas Mercado Livre e Shopee, faturamento, lucro e margem. Dados reais quando a integração for aprovada.</p></section>
+  <section data-panel="abc" class="hidden"><h3>▥ Curva ABC</h3><ul><li>A — produtos que mais vendem e dão lucro</li><li>B — produtos médios</li><li>C — produtos parados, para divulgar ou baixar preço</li></ul></section>
+  <section data-panel="ads" class="hidden"><h3>◎ Ads</h3><p>Gasto com anúncios Mercado Livre e Shopee abatido do lucro. Não ativar Ads sem sua aprovação.</p></section>
+  <section data-panel="analitico" class="hidden"><h3>Analítico de produtos</h3><p>🖼️ Produto, preço, custo, taxa, frete, lucro e margem por produto. Ranqueamento, reembolso e precificadora automática entram com a integração aprovada.</p></section>
+  <section data-panel="gerenciamento" class="hidden"><h3>Gerenciamento de produtos</h3><p>Anúncios, estoque, preços e produtos internos num lugar só.</p></section>
+  <section data-panel="configuracoes" class="hidden"><h3>Configurações e contas</h3><ul><li>Contas: Mercado Livre VINICIUSOSMAZIVIERO · Shopee viniciusmaziviero</li><li>Equipe: funcionários cadastrados na aba Equipe</li><li>Endereço da agência: mais próxima do seu endereço em Osasco</li><li>Notificação de venda: ligada, com produto, quantidade, valor e etiqueta</li><li>Produtos do meu estoque: marcados ESTOQUE</li><li>Ads: desligado, só liga com sua aprovação</li></ul></section>
+  <section data-panel="fulfillment" class="hidden"><h3>Gestão de Fulfillment</h3><p>Envios, etiquetas e agências num lugar só.</p></section>
+  </main>
+</div>
+<script src="app.js?v=1796948446"></script>
+</body>
+</html>
